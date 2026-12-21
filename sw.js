@@ -1,5 +1,5 @@
-const version = "ffe61dd3639557ac"
-const assets = ["NOTICES.txt","afterglow.png","assets/index-C7J9c6UJ.css","assets/index-Dj9sGdvG.js","assets/inter-latin-wght-normal-B-_oQOMI.woff2","earform.svg","icon-192.png","icon-512.png","index.html","manifest.webmanifest","register.js","tracks/afterglow.mp3","tracks/flux.mp3","tracks/side-street.mp3"]
+const version = "0e3bdb05b0840e06"
+const assets = ["NOTICES.txt","afterglow.png","assets/index-BakHK_Tr.css","assets/index-DbonHsVL.js","assets/inter-latin-wght-normal-B-_oQOMI.woff2","earform.svg","icon-192.png","icon-512.png","index.html","manifest.webmanifest","register.js","tracks/afterglow.mp3","tracks/flux.mp3","tracks/side-street.mp3"]
 // The build supplies version and assets. Limit access and cleanup to this app's scope.
 const scope = self.registration.scope
 const prefix = 'earform-web:' + scope + ':'
